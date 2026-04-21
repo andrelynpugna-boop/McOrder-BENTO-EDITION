@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Outfit:wght@700;800;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-brand-red: #DB0007;
+  --color-brand-yellow: #FFBC0D;
+  --color-brand-black: #1c1917; /* stone-900 */
+  --color-stone-50: #fafaf9;
+  --color-stone-100: #f5f5f4;
+  --color-stone-200: #e7e5e4;
+  --color-stone-500: #78716c;
+}
+
+@layer base {
+  body {
+    @apply bg-stone-50 text-stone-900 font-sans antialiased;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-black tracking-tight uppercase;
+  }
+}
+
+.mc-shadow {
+  @apply shadow-sm transition-shadow duration-300;
+}
+
+.mc-shadow:hover {
+  @apply shadow-md;
+}
+
+.bento-card {
+  @apply bg-white border border-stone-200 rounded-[32px] overflow-hidden;
+}
+
+.mc-button {
+  @apply px-8 py-4 bg-brand-yellow text-stone-900 font-black rounded-2xl transition-all duration-300 hover:scale-105 active:scale-95 shadow-sm flex items-center justify-center gap-2 uppercase text-sm tracking-widest;
+}
+
+.mc-button-outline {
+  @apply px-8 py-4 bg-stone-100 text-stone-900 font-black rounded-2xl transition-all duration-300 hover:bg-stone-200 active:scale-95 flex items-center justify-center gap-2 uppercase text-sm tracking-widest;
+}
+
+.mc-tag {
+  @apply bg-brand-yellow text-stone-900 px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-widest w-fit;
+}
+
